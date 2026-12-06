@@ -1,0 +1,8 @@
+#/usr/bin/env bash
+
+echo "hello"
+if true; then
+	echo "goodbye"
+fi
+
+
